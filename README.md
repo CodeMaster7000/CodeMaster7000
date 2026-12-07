@@ -9,7 +9,7 @@
 
 ### ⚡ New and Noteworthy ⚡
 
-🎄 Advent of Code 2026 is underway! Follow my [solutions](https://github.com/CodeMaster7000/Advent-of-Code-2026-Solutions) repository as we count down to the final puzzle. 🎄
+🎄 Advent of Code 2026 is underway. Follow along for more [solutions](https://github.com/CodeMaster7000/Advent-of-Code-2026-Solutions) as we count down to the final puzzle! 🎄
 
 ### About me
 
