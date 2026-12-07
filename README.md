@@ -16,13 +16,12 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=100&vCenter=true&width=435&lines=Keen+Python,+HTML,+and+JavaScript+developer;Full-stack+developer;4+years+of+programming+experience" alt="Typing SVG" /></a>
 
 - 🎇 On December 8th 2021, I began my Github journey. I had been programming for a short while before that, but it was the first time I had ever posted my code on the internet for the general public to see.
-- 🔭 I am currently working on Python and JavaScript projects to help intermediate and early advanced programmers.
+- 🔭 I am currently working on Python, C++, and JavaScript projects to help intermediate and early advanced programmers.
 - 🌱 I am currently researching data science and AI.
-- 🤔 I am looking for help with developing Python modules and an OS. 
 - 💬 Ask me about Python, HTML, CSS, and JavaScript. I might be able to help.
 - 📫 How to reach me: On [Github](https://github.com/CodeMaster7000) and via email (CodeMaster7000@gmail
 com).
-- 😄 Pronouns: He/him
+- 😄 Pronouns: He/Him
 - ⚡ Check out my Reading List in progress on [Medium](https://medium.com/@codemaster7000/list/ai-programming-and-tech-galore-cd381bb3c09e).
 
 ### Achievements
