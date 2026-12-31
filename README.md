@@ -9,7 +9,7 @@
 
 ### ⚡ New and Noteworthy ⚡
 
-🎄 Advent of Code 2026 has recently concluded. Follow my [solutions](https://github.com/CodeMaster7000/Advent-of-Code-2026-Solutions) and happy coding! 🎄
+Happy New Year ✧˚ ༘⋆𝟐𝟎𝟐7✧˚ ༘ ⋆ to everyone!
 
 ### About me
 
