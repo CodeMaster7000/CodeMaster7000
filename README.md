@@ -9,7 +9,7 @@
 
 ### ⚡ New and Noteworthy ⚡
 
-Happy New Year ✧˚ ༘⋆𝟐𝟎𝟐7✧˚ ༘ ⋆ to everyone!
+You're all up to date!
 
 ### About me
 
